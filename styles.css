@@ -132,3 +132,9 @@ input, select, textarea, button { font: inherit; }
   *, *::before, *::after { animation: none !important; transition: none !important; }
   .hero-text > *, .js .reveal { opacity: 1 !important; transform: none !important; }
 }
+
+/* Language switch */
+.lang { display: inline-flex; padding: 3px; border: 1.5px solid var(--line); border-radius: 999px; background: #fff; }
+.lang button { min-width: 44px; min-height: 38px; border: 0; border-radius: 999px; background: transparent; color: var(--muted); font-weight: 700; font-size: .9rem; cursor: pointer; transition: background .2s, color .2s; }
+.lang button[aria-pressed="true"] { background: var(--cedar); color: var(--labneh); }
+.lang button:focus-visible { outline: 3px solid var(--kraft); outline-offset: 2px; }
